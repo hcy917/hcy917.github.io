@@ -1,0 +1,133 @@
+/* ============================================================
+   Hatsune Miku theme layer
+   Teal #39c5bb / Magenta #e12885 / "01"
+   Loaded after the base theme so these rules win where intended.
+   ============================================================ */
+
+:root {
+	--miku-teal: #39c5bb;
+	--miku-teal-soft: rgba(57, 197, 187, 0.35);
+	--miku-pink: #e12885;
+}
+
+::selection {
+	background: rgba(57, 197, 187, 0.35);
+	color: inherit;
+}
+
+/* ---- Home banner ---- */
+
+.banner-title {
+	color: #f3fffd;
+	letter-spacing: -0.02em;
+	text-shadow:
+		0 0 22px rgba(57, 197, 187, 0.5),
+		0 0 70px rgba(57, 197, 187, 0.28),
+		0 4px 18px rgba(0, 0, 0, 0.75);
+}
+
+.banner-title::after {
+	content: "01";
+	display: inline-block;
+	vertical-align: super;
+	margin-left: 0.3em;
+	padding: 0.28em 0.42em;
+	border-radius: 0.38em;
+	background: var(--miku-teal);
+	color: #062927;
+	font-family: var(--font-jetbrains-mono, ui-monospace, monospace);
+	font-size: 0.2em;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	line-height: 1;
+	text-shadow: none;
+	box-shadow:
+		0 0 0 1px rgba(255, 255, 255, 0.35) inset,
+		0 0 28px rgba(57, 197, 187, 0.65);
+}
+
+.banner-subtitle {
+	color: rgba(224, 255, 251, 0.95) !important;
+	letter-spacing: 0.06em;
+	text-shadow:
+		0 0 18px rgba(57, 197, 187, 0.35),
+		0 2px 12px rgba(0, 0, 0, 0.75);
+}
+
+.banner-subtitle::before {
+	content: "// ";
+	color: var(--miku-teal);
+	opacity: 0.9;
+}
+
+.banner-link {
+	background: rgba(4, 28, 30, 0.45);
+	border-color: rgba(57, 197, 187, 0.4);
+	box-shadow: 0 0 24px -10px rgba(57, 197, 187, 0.9);
+}
+
+.banner-link:hover {
+	background: var(--miku-teal);
+	border-color: var(--miku-teal);
+	color: #04211f;
+	box-shadow: 0 0 32px -6px rgba(57, 197, 187, 0.8);
+}
+
+/* ---- Article typography ---- */
+
+.custom-md h2 {
+	border-left: 3px solid var(--miku-teal);
+	padding-left: 0.75rem;
+	letter-spacing: -0.01em;
+}
+
+.custom-md h2::before {
+	content: "♪";
+	margin-right: 0.4rem;
+	color: var(--miku-teal);
+	font-weight: 400;
+}
+
+.custom-md a {
+	text-decoration-color: rgba(57, 197, 187, 0.55);
+	text-underline-offset: 3px;
+}
+
+.custom-md a:hover {
+	text-decoration-color: var(--miku-teal);
+}
+
+.custom-md :not(pre) > code {
+	color: var(--miku-teal);
+}
+
+/* ---- Cards & profile ---- */
+
+.card-base {
+	transition:
+		border-color 0.25s ease,
+		box-shadow 0.25s ease;
+}
+
+.card-base:hover {
+	border-color: rgba(57, 197, 187, 0.28);
+	box-shadow: 0 18px 50px -32px rgba(57, 197, 187, 0.55);
+}
+
+.profile-avatar-image {
+	border-radius: 1.1rem;
+	box-shadow:
+		0 0 0 3px rgba(57, 197, 187, 0.35),
+		0 14px 44px -16px rgba(57, 197, 187, 0.55);
+}
+
+/* ---- Small details ---- */
+
+.site-footer .border-dashed {
+	border-color: rgba(57, 197, 187, 0.25);
+}
+
+#copyright-year {
+	color: var(--miku-teal);
+	font-family: var(--font-jetbrains-mono, ui-monospace, monospace);
+}
