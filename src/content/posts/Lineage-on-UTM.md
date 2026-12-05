@@ -1,15 +1,15 @@
 ---
 title: 【全网首发】在 macOS 上用 UTM 跑原生 arm64/x86_64 Android
 published: 2026-09-05
-updated: 2026-09-13
+updated: 2026-10-03
 pinned: true
 description: 在 macOS 上用 UTM 跑原生 arm64/x86_64 Android
 tags: [教程,Linux,Android]
 category: 教程
 draft: false
-image: ./Lineage-on-UTM.cover.jpg
+image: About-My-XP.assets/%E7%BA%B3%E8%A5%BF%E5%A6%B2%C2%B7%E4%BB%B0%E6%9C%88.png
 slug: Lineage-on-UTM
-author: Tedangi
+author: 𝘚𝘩𝘪𝘮𝘮𝘦𝘳𝘧𝘭𝘺 · 星沫 & Tedangi
 licenseName: CC BY-NC-SA 4.0
 ---
 
@@ -19,24 +19,27 @@ licenseName: CC BY-NC-SA 4.0
 
 ## 下载所需文件
 
-| # | 所需文件 / 项目 | 说明 | 下载 |
-|---:|---|---|---|
-| 1 | **Mac 电脑** | 一台 Mac | — |
-| 2 | **终端** | macOS 自带即可 | — |
-| 3 | **`android-platform-tools`** | 建议使用 `brew install android-platform-tools --cask` 安装 | — |
-| 4 | **`UTM.dmg`** | 所有 Mac · UTM 虚拟机 | [utmapp/UTM](https://github.com/utmapp/UTM) |
-| 5 | **`UTM-VM-lineage-**.*-yyyymmdd-jqssun-virtio_arm64only.zip`** | 主虚拟机文件 · arm64 · Apple Silicon | [jqssun/android-lineage-qemu](https://github.com/jqssun/android-lineage-qemu) |
-| 5 | **`UTM-VM-lineage-**.*-yyyymmdd-jqssun-virtio_*86_64.zip`** | 主虚拟机文件 · x86_64 · Intel Chip | [jqssun/android-lineage-qemu](https://github.com/jqssun/android-lineage-qemu) |
-| 6 | **`MindTheGapps-**.*.*-arm64-yyyymmdd_******.zip`** | *可选* · GApps Add-on · arm64 · Apple Silicon | [MindTheGapps/16.0.0-arm64](https://github.com/MindTheGapps/16.0.0-arm64) |
-| 7 | **`recovery_arm64only-userdebug.img`** | *可选* · 用于刷入未经验证的刷机包（用于刷入 GApps）的 Recovery · arm64 · Apple Silicon | [jqssun/android-lineage-qemu](https://github.com/jqssun/android-lineage-qemu) |
-| 7 | **`recovery_x86_64-userdebug.img`** | *可选* · 用于刷入未经验证的刷机包（用于刷入 GApps）的 Recovery · x86_64 · Intel Chip | [jqssun/android-lineage-qemu](https://github.com/jqssun/android-lineage-qemu) |
-| 8 | **`boot_arm64only.img`** | *可选* · Root 用 · arm64 · Apple Silicon | [jqssun/android-lineage-qemu](https://github.com/jqssun/android-lineage-qemu) |
-| 8 | **`boot_x86_64.img`** | *可选* · Root 用 · x86_64 · Intel Chip | [jqssun/android-lineage-qemu](https://github.com/jqssun/android-lineage-qemu) |
+| 所需文件 / 项目 | 说明 | 获取 |
+|---|---|---|
+| **Mac 电脑** | 一台不是很老的 Mac | [戳这里获取一台任意 Mac](https://www.apple.com.cn/mac) |
+| **终端** | macOS 自带即可 | - |
+| **`android-platform-tools`** | 建议使用 `brew install android-platform-tools --cask` 安装 | [Google Developers 链接](https://developer.android.com/tools/releases/platform-tools?hl=zh-cn#downloads) |
+| **`UTM.dmg`** | UTM 虚拟机 | [GitHub 链接(arm64 版本 · Apple Sillicon & x86_64 版本 · Intel Chip](https://github.com/utmapp/UTM/releases/latest) |
+| **`UTM-VM-lineage-**.*-yyyymmdd-jqssun-virtio_arm64only.zip`** | 主虚拟机文件 | [GitHub 链接(arm64 版本 · Apple Sillicon & x86_64 版本 · Intel Chip)](https://github.com/jqssun/android-lineage-qemu/releases/latest) |
+| **`MindTheGapps-**.*.*-arm64-yyyymmdd_******.zip`** | *可选* · GApps Add-on| [GitHub 链接(仅 arm64 · Apple Silicon)](https://github.com/MindTheGapps/16.0.0-arm64/releases/latest) |
+| **`recovery_arm64only-userdebug.img`** | *可选* · 用于刷入未经验证的刷机包（用于刷入 GApps）的 Recovery · arm64 · Apple Silicon | [GitHub 链接(arm64 版本 · Apple Sillicon & x86_64 版本 · Intel Chip](https://github.com/jqssun/android-lineage-qemu/releases/latest) |
+| **`boot_arm64only.img`** | *可选* · Root 用 | [GitHub 链接(arm64 版本 · Apple Sillicon)](https://github.com/jqssun/android-lineage-qemu) [GitHub 链接(x86_64 版本 · Intel Chip)](https://github.com/jqssun/android-lineage-qemu/releases/latest) |
+
 > [!CAUTION]
 >
 > GApps 仅有 `arm64` 架构 **如果你是 Intel Chip 用户 不要想了 没有你们对应架构的 GApps** 如果安装了不对应架构的 GApps 系统将会 `bootloop`
 >
 > `Recovery` 和 `boot.img(Kernel)` **有架构区分 刷之前务必仔细核对** 否则会出事
+
+> [!TIP]
+> 
+> 请尽可能下载对应自己电脑架构的虚拟机 虽然 QEMU 支持通过转译运行不对应电脑架构的虚拟机 但是需要转译 性能会差许多
+
 ---
 
 # 设置虚拟机
@@ -56,6 +59,7 @@ licenseName: CC BY-NC-SA 4.0
 > 另一个 `vda-2.qcow2` 是 `system` 分区 **随意调整此分区大小可能会导致不可预知的问题**
 >
 > > [!NOTE]
+> > 
 > > Android 16 最大支持 `16TiB` 的磁盘 再高会 bootloop 但是不建议分配 `16TiB` 会导致 QEMU 模拟不正确 有概率导致虚拟机卡死
 
 ![磁盘扩容](Lineage-on-UTM.assets/%E7%A3%81%E7%9B%98%E6%89%A9%E5%AE%B9.png)
@@ -146,7 +150,7 @@ licenseName: CC BY-NC-SA 4.0
 
 ![设置](Lineage-on-UTM.assets/%E8%AE%BE%E7%BD%AE.png)
 
-### 初始化 userdata 分区
+### 更改 userdata 分区大小
 
 6. 如果你调过 `userdata` 分区大小的话 退出到主界面 选择 `Recovery` 并且进入
 
@@ -166,7 +170,7 @@ licenseName: CC BY-NC-SA 4.0
    
    正常完成后应该输出：
    
-   ```text
+   ```Recovery
    -- Wiping data...
    Formatting /data...
    Formatting /cache...
@@ -192,6 +196,14 @@ licenseName: CC BY-NC-SA 4.0
 
 7. *[可选]* 安装 Google Apps
 
+   >[!NOTE]
+   >
+   >不建议在此虚拟机上安装 GApps
+   >
+   >一方面是麻烦 还有一方面是其次是经本人实测 装 GApps 可能会导致虚拟机经常性的莫名其妙卡死 十分不稳定
+   >
+   >:spoiler[~~***谷歌神秘💩⛰️代码发力哩（乐）***~~]
+   
    > [!CAUTION]
    >
    > GApps 必须在第一次启动系统之前安装 否则会 `bootloop` 所以第一次启动系统前千万要斟酌一下 确保不会用到 GApps 再启动 不然后期再想装只能恢复出厂设置再安装
@@ -200,7 +212,7 @@ licenseName: CC BY-NC-SA 4.0
    > >
    > > 因为虚拟机自带的 `Recovery` 有强制包签名校验 导致刷入开源没有签名的 GApps Add-on 会报错
    > >
-   > > ```text
+   > > ```Recovery
    > > ERROR: Recovery: Faiied to verffy whole-file signature.
    > > Update package verification took 10.6 s （result 1）.
    > > ERROR: recovery: Signature verification failed.
@@ -209,7 +221,7 @@ licenseName: CC BY-NC-SA 4.0
    > >
    > > 所以要刷入带 `userdebug` 标签的允许刷入未经签名的包的 `Recovery`
 
-#### 刷入 userdebug Recovery
+#### 刷入带 userdebug 标签的 Recovery
 
 - 进入 `Recovery` 首页 - `Advanced` - `Enter fastboot` 进入 `fastbootd` 并记下上面的 `IPv4 address - 192.168.**.*`
 
@@ -233,7 +245,7 @@ licenseName: CC BY-NC-SA 4.0
 
   > [!TIP]
   >
-  > ```text
+  > ```Recovery
   > ERROR: recovery： [libfs_mgr］ Failed to mount /mnt/vendor/shared: Invalid argument
   > ERROR: recovery： [libfs_mgr］ Failed to mount /mnt/vendor/shared: No such file or directory
   > ERROR: recovery： [libfs_mgr］ Failed to mount for path ［/mnt/vendor/shared］
@@ -275,7 +287,7 @@ licenseName: CC BY-NC-SA 4.0
 
   - `Recovery` 里会提示
   
-  ```text 
+  ```Recovery 
   Signature verification failed
   Install anyway?
   ```
@@ -286,18 +298,18 @@ licenseName: CC BY-NC-SA 4.0
   >
   > 应当会输出
   >
-  > ```text
+  > ```Recovery
   > ERROR: recovery: Failed to find CPU thermal info in /sys/class/thermal/
   > ```
   > 报错这个这是正常的 因为虚拟机的缘故
   > 
-  > ```text
+  > ```Recovery
   > Supported API:3
   > Finding update package.
   > Verifying update package.
   > ```
   > 
-  > ```text
+  > ```Recovery
   > ERROR: recovery: failed to verify whole-file signature
   > Update package verification took 10.6 s （result 1）・
   > ERROR: recovery: Signature verification failed
@@ -306,14 +318,14 @@ licenseName: CC BY-NC-SA 4.0
   > 
   > 报错这个也是正常的 因为开源 GApps 没有包签名 只要在 `Recovery` 里提示
   >
-  > ```text 
+  > ```Recovery 
   > Signature verification failed
   > Install anyway?
   > ```
   >
   > 的时候选 `Yes` 即可继续 
   > 
-  > ```text
+  > ```Recovery
   > Installing update.
   > **********************
   > MindTheGapps installer
@@ -324,7 +336,7 @@ licenseName: CC BY-NC-SA 4.0
 
 - 当 UI 再次出现 `Recovery` 日志提示
   
-  ```text
+  ```Recovery
   Cleaning up files
   Unmounting partitions
   Done!
