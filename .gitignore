@@ -1,6 +1,6 @@
 # build output
 dist/
-dist-project/
+dist-project*/
 playwright-report/
 test-results/
 

@@ -94,7 +94,12 @@ export function url(path: string): string {
 	}
 
 	// 只有本地相对路径才添加BASE_URL
-	return joinUrl("", import.meta.env.BASE_URL, path);
+	const base = import.meta.env.BASE_URL;
+	// 已经是带 base 的绝对路径时不要重复拼接（项目页部署常见）
+	if (base !== "/" && path.startsWith(base)) {
+		return path;
+	}
+	return joinUrl("", base, path);
 }
 
 // 内容详情页路径模式：文章(/posts/、/post/) 与 项目详情(/projects/<slug>/)

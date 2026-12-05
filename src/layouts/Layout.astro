@@ -140,7 +140,11 @@ let ogImageWidth: number | undefined;
 let ogImageHeight: number | undefined;
 const isGeneratedOg = siteConfig.post.generateOgImages && postSlug;
 if (isGeneratedOg) {
-	ogImageUrl = new URL(`/og/${postSlug}.png`, Astro.site).toString();
+	// 项目页部署时 OG 图同样在 base 下，不能直接用根路径覆盖站点子路径
+	ogImageUrl = new URL(
+		url(`/og/${postSlug}.png`),
+		Astro.site ?? Astro.url,
+	).toString();
 	ogImageWidth = 1200;
 	ogImageHeight = 630;
 } else if (postCoverImage) {
