@@ -121,7 +121,7 @@ export const siteConfig: SiteConfig = {
 		logo: {
 			type: "image",
 			value: "assets/images/miku/logo.png",
-			alt: "Miku 01",
+			alt: "Miku",
 		},
 		// 导航栏标题
 		title: "Tedangi",
