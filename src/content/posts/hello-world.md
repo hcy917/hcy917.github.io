@@ -32,6 +32,6 @@ author: Tedangi
 
 - [Bilibili](https://space.bilibili.com/3493128549959909)
 - [Telegram](https://t.me/Tedangi)
-- [RSS](/rss/)
+- [RSS](../../rss.xml)
 
 > 世界第一的公主殿下 ♪

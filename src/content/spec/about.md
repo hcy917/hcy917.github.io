@@ -15,7 +15,7 @@
 
 - [Bilibili](https://space.bilibili.com/3493128549959909)
 - [Telegram](https://t.me/Tedangi)
-- [RSS](/rss/)
+- [RSS](../rss.xml)
 
 ## 致谢
 

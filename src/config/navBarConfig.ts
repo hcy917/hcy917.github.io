@@ -50,7 +50,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			},
 			{
 				name: "RSS",
-				url: "/rss/",
+				url: "/rss.xml",
 				icon: "fa7-solid:rss",
 			},
 		],
