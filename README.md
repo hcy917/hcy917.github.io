@@ -2,7 +2,8 @@
 
 初音未来风格的个人博客，基于 [Firefly](https://github.com/CuteLeaf/Firefly) / [Astro](https://astro.build/) 构建，部署在 GitHub Pages。
 
-- 站点：<https://tedangi.github.io>
+- 站点：<https://tedangi.github.io>（当前部署在 <https://hcy917.github.io/tedangi.github.io/>）
+- Bilibili：<https://space.bilibili.com/3493128549959909>
 - Telegram：<https://t.me/Tedangi>
 - 配色：Miku teal `#39c5bb`，默认暗色
 - 看板娘 / Live2D：已关闭

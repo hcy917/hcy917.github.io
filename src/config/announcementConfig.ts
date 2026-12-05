@@ -5,7 +5,8 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "Miku Miku ♪",
 
 	// 公告内容
-	content: "欢迎来到 Tedangi 的小站。这里记录 Android、Linux，以及一些不务正业的折腾。",
+	content:
+		"欢迎来到 Tedangi 的小站。这里记录 Android、Linux，以及一些不务正业的折腾。",
 
 	// 是否允许用户关闭公告
 	closable: true,
