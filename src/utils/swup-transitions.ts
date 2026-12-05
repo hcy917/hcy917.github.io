@@ -249,7 +249,7 @@ function registerSwupHooks(): void {
 
 		// 同步主题状态 - 解决从首页进入文章页面时代码块渲染问题
 		const storedTheme =
-			localStorage.getItem("theme") ||
+			localStorage.getItem("theme-v2") ||
 			siteConfig.themeColor.defaultMode ||
 			"light";
 		let isDark = false;
