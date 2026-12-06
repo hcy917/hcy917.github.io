@@ -15,8 +15,10 @@ interface Props {
 
 const { config } = Astro.props;
 const first = Array.isArray(config.model) ? config.model[0] : config.model;
-const width = typeof config.size === "number" ? config.size : (config.size?.width ?? 200);
-const height = typeof config.size === "number" ? config.size : (config.size?.height ?? 265);
+const width =
+	typeof config.size === "number" ? config.size : (config.size?.width ?? 200);
+const height =
+	typeof config.size === "number" ? config.size : (config.size?.height ?? 265);
 const side = config.position === "bottom-right" ? "right" : "left";
 const mobileBreakpoint = config.responsive?.mobileBreakpoint ?? 768;
 const hideOnMobile = config.responsive?.hideOnMobile ?? true;
