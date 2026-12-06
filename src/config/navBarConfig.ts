@@ -43,6 +43,12 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 				icon: "fa7-brands:bilibili",
 			},
 			{
+				name: "GitHub",
+				url: "https://github.com/hcy917",
+				external: true,
+				icon: "fa7-brands:github",
+			},
+			{
 				name: "Telegram",
 				url: "https://t.me/Tedangi",
 				external: true,

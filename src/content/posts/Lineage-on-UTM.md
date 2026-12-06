@@ -7,7 +7,7 @@ description: 在 macOS 上用 UTM 跑原生 arm64/x86_64 Android
 tags: [教程,Linux,Android]
 category: 教程
 draft: false
-image: About-My-XP.assets/%E7%BA%B3%E8%A5%BF%E5%A6%B2%C2%B7%E4%BB%B0%E6%9C%88.png
+image: ./Lineage-on-UTM.cover.jpg
 slug: Lineage-on-UTM
 author: 𝘚𝘩𝘪𝘮𝘮𝘦𝘳𝘧𝘭𝘺 · 星沫 & Tedangi
 licenseName: CC BY-NC-SA 4.0
@@ -24,11 +24,11 @@ licenseName: CC BY-NC-SA 4.0
 | **Mac 电脑** | 一台不是很老的 Mac | [戳这里获取一台任意 Mac](https://www.apple.com.cn/mac) |
 | **终端** | macOS 自带即可 | - |
 | **`android-platform-tools`** | 建议使用 `brew install android-platform-tools --cask` 安装 | [Google Developers 链接](https://developer.android.com/tools/releases/platform-tools?hl=zh-cn#downloads) |
-| **`UTM.dmg`** | UTM 虚拟机 | [GitHub 链接(arm64 版本 · Apple Sillicon & x86_64 版本 · Intel Chip](https://github.com/utmapp/UTM/releases/latest) |
-| **`UTM-VM-lineage-**.*-yyyymmdd-jqssun-virtio_arm64only.zip`** | 主虚拟机文件 | [GitHub 链接(arm64 版本 · Apple Sillicon & x86_64 版本 · Intel Chip)](https://github.com/jqssun/android-lineage-qemu/releases/latest) |
-| **`MindTheGapps-**.*.*-arm64-yyyymmdd_******.zip`** | *可选* · GApps Add-on| [GitHub 链接(仅 arm64 · Apple Silicon)](https://github.com/MindTheGapps/16.0.0-arm64/releases/latest) |
-| **`recovery_arm64only-userdebug.img`** | *可选* · 用于刷入未经验证的刷机包（用于刷入 GApps）的 Recovery · arm64 · Apple Silicon | [GitHub 链接(arm64 版本 · Apple Sillicon & x86_64 版本 · Intel Chip](https://github.com/jqssun/android-lineage-qemu/releases/latest) |
-| **`boot_arm64only.img`** | *可选* · Root 用 | [GitHub 链接(arm64 版本 · Apple Sillicon)](https://github.com/jqssun/android-lineage-qemu) [GitHub 链接(x86_64 版本 · Intel Chip)](https://github.com/jqssun/android-lineage-qemu/releases/latest) |
+| **`UTM.dmg`** | UTM 虚拟机 | [GitHub 链接（arm64 版本 · Apple Silicon & x86_64 版本 · Intel Chip）](https://github.com/utmapp/UTM/releases/latest) |
+| **`UTM-VM-lineage-**.*-yyyymmdd-jqssun-virtio_arm64only.zip`** | 主虚拟机文件 | [GitHub 链接(arm64 版本 · Apple Silicon & x86_64 版本 · Intel Chip)](https://github.com/jqssun/android-lineage-qemu/releases/latest) |
+| **`MindTheGapps-**.*.*-arm64-yyyymmdd_******.zip`** | *可选* · GApps Add-on| [GitHub 链接（仅 arm64 · Apple Silicon）](https://github.com/MindTheGapps/16.0.0-arm64/releases/latest) |
+| **`recovery_arm64only-userdebug.img`** | *可选* · 用于刷入未经验证的刷机包（用于刷入 GApps）的 Recovery · arm64 · Apple Silicon | [GitHub 链接（arm64 版本 · Apple Silicon & x86_64 版本 · Intel Chip）](https://github.com/jqssun/android-lineage-qemu/releases/latest) |
+| **`boot_arm64only.img`** | *可选* · Root 用 | [GitHub 链接（arm64 版本 · Apple Silicon）](https://github.com/jqssun/android-lineage-qemu) [GitHub 链接（x86_64 版本 · Intel Chip）](https://github.com/jqssun/android-lineage-qemu/releases/latest) |
 
 > [!CAUTION]
 >
@@ -106,7 +106,7 @@ licenseName: CC BY-NC-SA 4.0
 >
 > > `Low performance optimizations`
 > >
-> > 低性能优化 默认关闭 如果你的 Mac 是 Apple Sillicon 则保持默认 不用开 如果是 Intel 芯片用户则视情况开 **大部分情况下你不需要开这个 保持默认即可** 
+> > 低性能优化 默认关闭 如果你的 Mac 是 Apple Silicon 则保持默认 不用开 如果是 Intel 芯片用户则视情况开 **大部分情况下你不需要开这个 保持默认即可** 
 >
 > > **`Mitigations`**
 > >

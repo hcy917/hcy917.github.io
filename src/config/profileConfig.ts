@@ -28,6 +28,12 @@ export const profileConfig: ProfileConfig = {
 			showName: false,
 		},
 		{
+			name: "GitHub",
+			icon: "fa7-brands:github",
+			url: "https://github.com/hcy917",
+			showName: false,
+		},
+		{
 			name: "Telegram",
 			icon: "fa7-brands:telegram",
 			url: "https://t.me/Tedangi",

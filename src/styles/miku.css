@@ -159,3 +159,21 @@ html[data-wallpaper-mode="banner"] #navbar {
 html:not(.dark)[data-wallpaper-mode="banner"] #navbar {
 	color: #0b3b3a;
 }
+
+/* Mobile: wide markdown tables should wrap instead of being clipped */
+@media (max-width: 768px) {
+	.custom-md table {
+		table-layout: fixed;
+		width: 100%;
+		min-width: 100%;
+	}
+	.custom-md th,
+	.custom-md td {
+		min-width: 0;
+	}
+	.custom-md td code,
+	.custom-md th code {
+		white-space: normal;
+		overflow-wrap: anywhere;
+	}
+}

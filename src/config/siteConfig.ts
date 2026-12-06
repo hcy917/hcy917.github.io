@@ -52,7 +52,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "Hatsune Miku · 39",
 
 	// 站点 URL
-	site_url: siteUrlOverride || "https://tedangi.github.io",
+	site_url: siteUrlOverride || "https://hcy917.github.io",
 
 	// 站点描述
 	description:

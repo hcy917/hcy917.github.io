@@ -31,6 +31,7 @@ author: Tedangi
 ## 找到我
 
 - [Bilibili](https://space.bilibili.com/3493128549959909)
+- [GitHub](https://github.com/hcy917)
 - [Telegram](https://t.me/Tedangi)
 - [RSS](../../rss.xml)
 
