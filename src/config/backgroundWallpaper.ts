@@ -62,11 +62,11 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			titleSize: "5rem",
 			// 主页横幅副标题
 			subtitle: [
-				"世界第一的公主殿下 ♪",
-				"把喜欢的歌，写进代码里。",
-				"Electric Angel · 39",
-				"Miku Miku ni shite ageru ♪",
-				"在雨声与代码之间，保持热爱。",
+				"世界で一番のお姫様 ♪",
+				"好きな歌を、コードに刻む。",
+				"エレクトリック・エンジェル · 39",
+				"みくみくにしてあげる ♪",
+				"雨音とコードのあいだで。",
 			],
 			// 主页横幅副标题字体大小
 			subtitleSize: "1.6rem",
